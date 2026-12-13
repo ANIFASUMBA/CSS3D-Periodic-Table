@@ -1,6 +1,6 @@
 # 3D Interactive Periodic Table
 
-An interactive 3D periodic table of all 118 chemical elements built with Three.js (`CSS3DRenderer` and `CSS3DObject`), Tween.js animations, and `TrackballControls`.
+An interactive 3D periodic table of all 118 chemical elements built with Three.js (`CSS3DRenderer` and `CSS3DObject`), Tween.js animations, and `TrackballControls`
 
 ## Features
 
