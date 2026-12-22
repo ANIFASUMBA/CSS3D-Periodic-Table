@@ -6,7 +6,7 @@ An interactive 3D periodic table of all 118 chemical elements built with Three.j
 
 * **All 118 Elements:** Displays each element's atomic number, symbol, name, atomic mass, and category-tinted styling.
 * **Four Morphing Layouts:** Smoothly transition between **table**, **sphere**, **helix**, and **grid** views using the top navigation bar.
-* **Interactive 3D Camera & Auto-Rotation:** Drag to orbit, scroll to zoom, and enjoy gentle horizontal rotation when viewing the **sphere**, **helix**, or **grid** layouts.
+* **Interactive 3D Camera & Auto-Rotation:** Drag to orbit, scroll to zoom, and enjoy gentle horizontal rotation when viewing the **sphere**, **helix**, or **grid** layouts
 * **Responsive Viewport:** Automatically adjusts camera aspect ratio and renderer dimensions when the window is resized.
 
 ## How to Run
